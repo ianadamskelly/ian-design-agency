@@ -215,6 +215,23 @@ Build product shop and downloads.
 ### Phase 7
 SEO, analytics, QA, deployment.
 
+### Phase 2 Platform Expansion
+After the launched Phase 1 site, the next major product phase is the platform expansion layer. Follow `docs/PHASE_2_PLATFORM_EXPANSION_PLAN.md`.
+
+Build:
+- Client portal
+- Membership area
+- Template library
+- Course area
+- Affiliate/referral system
+- AI tools dashboard
+
+Rules:
+- Reuse the existing customers, users, orders, downloads, projects, products, settings, and Filament patterns where possible.
+- Enforce account-level authorization before exposing portal, membership, course, template, referral, or AI output data.
+- Start membership and referral workflows with manual admin controls before adding payment automation or automated payouts.
+- Keep AI tools practical, rate-limited, and clear that outputs are drafts.
+
 ## Critical Warnings
 - Do not build a pyramid scheme system.
 - Do not build recruitment-based compensation.

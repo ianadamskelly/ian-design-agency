@@ -61,16 +61,24 @@ Cannot:
 - Change products
 - Manage settings
 
-### Client / Customer
-Future role.
+### Client / Customer / Member
+Phase 2 portal role.
 
 Can:
 - View downloads
 - View project files
-- View invoices if client portal exists
+- View project status
+- View support requests
+- View membership resources if access is active
+- View purchased/member templates
+- View enrolled courses and lesson progress
+- View saved AI tool outputs
+- Use referral links/codes if approved
 
 Cannot:
 - Access admin panel
+- Access another customer's records
+- Manage other members, referrals, courses, templates, or AI tools
 
 ## Permission Groups
 

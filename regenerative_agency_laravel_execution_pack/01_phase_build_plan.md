@@ -158,12 +158,25 @@ Done when:
 - No critical bugs remain.
 - Production site works.
 
-## Phase 9 — Future Upgrades
-Add later:
-- Payment gateway
+## Phase 9 — Phase 2 Platform Expansion
+**Goal:** turn the launched website into a logged-in client, member, and digital asset platform.
+
+Build:
 - Client portal
-- Subscriptions/membership
-- Email automation
+- Membership area
+- Template library
+- Course area
+- Affiliate/referral system
+- AI tools dashboard
+
+Primary docs:
+- `docs/PHASE_2_PLATFORM_EXPANSION_PLAN.md`
+
+Later platform upgrades:
+- Automated payment gateway subscriptions
+- Automated affiliate payouts
 - Proposal builder
 - Advanced analytics
-- AI assistant
+- Advanced LMS features
+- Native/mobile app experience
+- Deeper AI workflow automation

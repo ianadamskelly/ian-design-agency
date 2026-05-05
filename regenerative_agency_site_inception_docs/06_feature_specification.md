@@ -335,15 +335,50 @@ Track:
 - Case study visits
 - Blog-to-lead conversions
 
-## Future Features
-- Client portal
-- Project management dashboard
-- Invoice generation
-- Subscription library
-- Membership resources
-- Referral program
-- Affiliate program
-- AI chatbot assistant
-- Custom proposal builder
-- Appointment scheduling
-- Course area
+## Phase 2 Platform Expansion Features
+
+Phase 2 should focus on the logged-in platform layer that builds recurring value after the public website launch.
+
+### Client Portal
+- Customer login and account dashboard
+- Orders and secure downloads
+- Project status and delivery links
+- Support/contact requests
+- Customer profile and organization details
+
+### Membership Area
+- Membership plans
+- Manual access grants for the first version
+- Member dashboard
+- Gated resources, templates, and courses
+- Access expiry/renewal fields
+
+### Template Library
+- Template collections and categories
+- Search/filter experience
+- Preview images
+- Versioned files
+- Access rules for free, purchased, and member-only templates
+
+### Course Area
+- Courses, modules, and lessons
+- Lesson content, embeds, and files
+- Course access rules
+- Lesson progress tracking
+- Admin course management
+
+### Affiliate/Referral System
+- Referral profiles
+- Referral codes and share links
+- Attribution on leads, orders, customers, and membership signups
+- Reward/commission status tracking
+- Manual payout/reward workflow for version 1
+
+### AI Tools Dashboard
+- Protected user dashboard for practical AI tools
+- Tool definitions and prompt templates
+- Saved user outputs
+- Usage quotas/rate limits
+- Admin-managed AI tool settings
+
+See `docs/PHASE_2_PLATFORM_EXPANSION_PLAN.md` for the implementation plan.

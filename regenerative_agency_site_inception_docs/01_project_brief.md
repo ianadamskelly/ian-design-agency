@@ -174,9 +174,24 @@ Do not build these in the first release unless absolutely necessary:
 - Complex subscription billing
 - Advanced affiliate system
 - Multi-vendor marketplace
-- Complex AI chatbot
+- Advanced autonomous AI assistant
 - Custom page builder
 - Advanced learning management system
 - Multi-tenant SaaS
 
 These can be added later.
+
+## Next Major Phase After Version 1
+
+After the deployed version 1 website, the next major phase should intentionally move the project from a public marketing and sales site into a logged-in platform.
+
+Phase 2 should include:
+
+- Client portal
+- Membership area
+- Template library
+- Course area
+- Affiliate/referral system
+- AI tools dashboard
+
+The detailed Phase 2 scope is maintained in `docs/PHASE_2_PLATFORM_EXPANSION_PLAN.md`.

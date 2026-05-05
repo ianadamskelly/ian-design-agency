@@ -35,4 +35,12 @@ return [
         ],
     ],
 
+    'sifalopay' => [
+        'username' => env('SIFALOPAY_USERNAME'),
+        'password' => env('SIFALOPAY_PASSWORD'),
+        'gateway_url' => env('SIFALOPAY_GATEWAY_URL', 'https://api.sifalopay.com/gateway/'),
+        'verify_url' => env('SIFALOPAY_VERIFY_URL', 'https://api.sifalopay.com/gateway/verify.php'),
+        'checkout_url' => env('SIFALOPAY_CHECKOUT_URL', 'https://pay.sifalo.com/checkout/'),
+    ],
+
 ];

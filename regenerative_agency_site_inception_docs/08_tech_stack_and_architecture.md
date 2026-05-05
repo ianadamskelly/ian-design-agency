@@ -163,7 +163,7 @@ Version 1:
 - Manual payment confirmation
 - Local mobile money instructions
 
-Version 2:
+Later payment automation:
 - Flutterwave
 - Stripe if needed
 - PayPal if needed
@@ -243,12 +243,17 @@ Version 1:
 - Admin login only
 - No public user accounts unless needed for product download access
 
-Version 2:
-- Customer accounts
+Phase 2 platform expansion:
+- Customer/member accounts
 - Client portal
-- Saved downloads
-- Invoices
+- Saved orders and downloads
+- Project status and delivery files
 - Support requests
+- Membership access
+- Template library access
+- Course progress
+- Referral attribution
+- AI tool outputs
 
 ## File Storage
 

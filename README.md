@@ -1,3 +1,29 @@
+# Regenerative Agency / Ian Design Agency
+
+Laravel + Filament platform for the agency website, admin CMS, lead workflow, digital products, free resources, checkout/download delivery, newsletter, and CRM.
+
+## Current Roadmap
+
+Phase 1 has been deployed. The next major phase is the platform expansion layer:
+
+- Client portal
+- Membership area
+- Template library
+- Course area
+- Affiliate/referral system
+- AI tools dashboard
+
+Primary planning document: `docs/PHASE_2_PLATFORM_EXPANSION_PLAN.md`.
+
+Supporting roadmap docs:
+
+- `regenerative_agency_site_inception_docs/12_project_roadmap_and_lifecycle.md`
+- `regenerative_agency_laravel_execution_pack/01_phase_build_plan.md`
+- `regenerative_agency_site_inception_docs/06_feature_specification.md`
+- `docs/ACCOMPLISHMENTS_SO_FAR.md`
+
+## Laravel Base
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">

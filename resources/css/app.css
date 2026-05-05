@@ -6,6 +6,41 @@
 @source '../**/*.js';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-heading: 'Sora', 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --color-agency-primary: #ff5f00;
+    --color-agency-dark: #171717;
+    --color-agency-soft-black: #0e0e0e;
+    --color-agency-cream: #f7f4ef;
+    --color-agency-light: #dedede;
+    --color-agency-gray: #4d4d4d;
+    --color-agency-border: #e8e3dc;
+    --shadow-agency-card: 0 12px 40px rgba(0, 0, 0, 0.1);
+    --shadow-agency-soft: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #ffffff;
+    color: #171717;
+    font-family: var(--font-sans);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+    letter-spacing: 0;
+}
+
+::selection {
+    background: #ff5f00;
+    color: #ffffff;
 }

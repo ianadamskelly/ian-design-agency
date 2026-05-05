@@ -1,0 +1,35 @@
+<?php
+
+namespace App\Filament\Resources\Settings\Schemas;
+
+use Filament\Forms\Components\Select;
+use Filament\Forms\Components\Textarea;
+use Filament\Forms\Components\TextInput;
+use Filament\Schemas\Components\Section;
+use Filament\Schemas\Schema;
+
+class SettingForm
+{
+    public static function configure(Schema $schema): Schema
+    {
+        return $schema
+            ->components([
+                Section::make('Setting')
+                    ->schema([
+                        TextInput::make('key')->required()->unique(ignoreRecord: true)->maxLength(255),
+                        Select::make('type')
+                            ->required()
+                            ->default('string')
+                            ->options([
+                                'string' => 'String',
+                                'text' => 'Text',
+                                'boolean' => 'Boolean',
+                                'json' => 'JSON',
+                            ]),
+                        TextInput::make('group')->maxLength(255),
+                        Textarea::make('value')->columnSpanFull(),
+                    ])
+                    ->columns(2),
+            ]);
+    }
+}

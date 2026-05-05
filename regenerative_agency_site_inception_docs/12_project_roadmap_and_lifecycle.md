@@ -198,16 +198,38 @@ Version 1 should prove:
 - Emails work
 - Backups are configured
 
-## Phase 10 — Post-Launch Growth
+## Phase 10 — Phase 2 Platform Expansion
+
+### Build
+- Client portal
+- Membership area
+- Template library
+- Course area
+- Affiliate/referral system
+- AI tools dashboard
+
+### Success Criteria
+- Clients can log in and access their own orders, downloads, and project status.
+- Members can access gated templates, resources, and courses.
+- Product buyers have a return dashboard instead of a one-time download experience.
+- Referral links/codes can attribute leads, orders, and member signups.
+- At least one practical AI tool is available inside a protected dashboard.
+- Admin can manage portal users, memberships, templates, courses, referrals, and AI tool settings.
+- Access control is enforced and tested.
+
+### Reference
+- See `docs/PHASE_2_PLATFORM_EXPANSION_PLAN.md` for the detailed scope.
+
+## Phase 11 — Post-Launch Growth
 
 ### Improve
 - Add more case studies
 - Publish blog posts
 - Create lead magnets
-- Launch product shop
+- Expand template and course inventory
 - Build email follow-up
-- Add client portal later
-- Add subscription resource library later
+- Improve membership retention
+- Add automated subscription billing when the manual membership flow proves demand
 
 ## MVP Scope
 
@@ -237,9 +259,9 @@ Version 1 should prove:
 - Advanced analytics
 
 ### Not Yet
-- Full SaaS system
-- Affiliate marketplace
-- Advanced AI chatbot
+- Full multi-tenant SaaS system
+- Multi-vendor affiliate marketplace
+- Advanced autonomous AI agent
 - Complex scheduling system
 - Multi-tenant architecture
 
@@ -302,6 +324,9 @@ Every quarter:
 - Add case studies
 - Update packages
 - Add products
+- Add templates and course lessons
+- Review memberships and referral performance
+- Improve AI tool usefulness and safety
 - Review SEO rankings
 - Improve forms
 - Remove weak content

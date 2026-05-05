@@ -1,0 +1,11 @@
+<div class="hidden" aria-hidden="true">
+    <label for="website_url">Website</label>
+    <input
+        id="website_url"
+        name="website_url"
+        type="text"
+        value=""
+        tabindex="-1"
+        autocomplete="off"
+    >
+</div>
